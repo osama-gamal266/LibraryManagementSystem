@@ -1,0 +1,36 @@
+# Visual Studio / .NET
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.log
+*.ilk
+*.pdb
+*.obj
+*.exe
+*.dll
+
+# Rider
+.idea/
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+
+# ASP.NET / MVC
+wwwroot/lib/
+
+# Database files
+*.mdf
+*.ldf
+
+# EF Core Migrations
+**/Migrations/
+
+# Others
+*.vsconfig
+*.db
+*.bak
